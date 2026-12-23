@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "askcrawl": {
+      "type": "http",
+      "url": "https://api.askcrawl.com/mcp"
+    }
+  }
+}

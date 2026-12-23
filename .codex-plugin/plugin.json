@@ -1,0 +1,46 @@
+{
+  "name": "askcrawl",
+  "version": "1.0.0",
+  "description": "See what ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao, DeepSeek and more really answer: full text, sources and searches. Check whether AI recommends a brand, who it names instead and which pages it uses.",
+  "author": {
+    "name": "AskCrawl",
+    "email": "support@askcrawl.com",
+    "url": "https://www.askcrawl.com"
+  },
+  "homepage": "https://www.askcrawl.com/docs/mcp/?utm_source=codex-plugin",
+  "repository": "https://github.com/askcrawlhq/askcrawl-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ai-visibility",
+    "geo",
+    "aeo",
+    "llm-visibility",
+    "chatgpt",
+    "perplexity",
+    "google-ai-overviews",
+    "doubao",
+    "deepseek",
+    "citations",
+    "query-fan-out",
+    "seo",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AskCrawl",
+    "shortDescription": "Real AI answers, sources and AI visibility checks",
+    "longDescription": "See what ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao, DeepSeek and more really answer: full text, sources and searches. Check whether AI recommends a brand, who it names instead and which pages it uses.",
+    "developerName": "AskCrawl",
+    "category": "Marketing",
+    "websiteURL": "https://www.askcrawl.com",
+    "privacyPolicyURL": "https://www.askcrawl.com/privacy/",
+    "termsOfServiceURL": "https://www.askcrawl.com/terms/",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Check whether AI recommends my brand",
+      "Show what ChatGPT answers and which pages it cites",
+      "Show what AI searched for before it answered"
+    ]
+  }
+}
