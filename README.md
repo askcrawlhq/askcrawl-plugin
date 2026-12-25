@@ -86,6 +86,6 @@ Looking up platforms and prices needs no account. New accounts get trial credit.
 
 ## Links
 
-[MCP server](https://www.askcrawl.com/docs/mcp/?utm_source=askcrawl-plugin) · [API docs](https://www.askcrawl.com/docs/?utm_source=askcrawl-plugin) · [One command report](https://github.com/askcrawlhq/ai-visibility-tracker) · [Privacy](https://www.askcrawl.com/privacy/) · [Terms](https://www.askcrawl.com/terms/)
+[MCP server](https://www.askcrawl.com/docs/mcp/?utm_source=askcrawl-plugin) · [MCP package (`askcrawl-mcp`)](https://github.com/askcrawlhq/askcrawl-mcp) · [Python (`askcrawl`)](https://pypi.org/project/askcrawl/) · [Node.js (`askcrawl`)](https://www.npmjs.com/package/askcrawl) · [API docs](https://www.askcrawl.com/docs/?utm_source=askcrawl-plugin) · [One command report](https://github.com/askcrawlhq/ai-visibility-tracker) · [Privacy](https://www.askcrawl.com/privacy/) · [Terms](https://www.askcrawl.com/terms/)
 
 MIT licensed. The AskCrawl service has its own [terms](https://www.askcrawl.com/terms/). Operated by Aurevant LLC, not affiliated with the AI platforms or coding tools named here. Questions: support@askcrawl.com
